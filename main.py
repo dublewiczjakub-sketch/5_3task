@@ -1,0 +1,16 @@
+class BaseContact:
+    def __init__(self, first_name, last_name, phone, email):
+        self.first_name = first_name
+        self.last_name = last_name
+        self.phone = phone
+        self.email = email
+
+    def contact(self):
+        print(
+            f"Wybieram numer {self.phone} i dzwonię do "
+            f"{self.first_name} {self.last_name}"
+        )
+
+    @property
+    def label_length(self):
+        return len(self.first_name) + len(self.last_name)
